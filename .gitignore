@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Datasets (optional if you want them excluded)
+building_phases_dataset/
+road_phases_dataset/
+type_dataset/
+preprocess_output/
+raw_dataset/
+raw_images/
+trained_models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Notebooks
+.ipynb_checkpoints/
+venv/
